@@ -21,4 +21,4 @@ images:
   - name: ghcr.io/nile-quran-community/nile-quran-nextjs
     newTag: 2.26.0@sha256:8c35e8f00fbdccf19104ff286155d8f1423e10fb5b0c2c2377f350f0e9ae4d76
   - name: ghcr.io/nile-quran-community/nile-quran-django
-    newTag: 1.17.1@sha256:26b0804f6199f5df96d7d5a84bc9ee0b359ae1c4b25d010765a10dfa88be72dd
+    newTag: 1.17.2@sha256:5b4e399d386d3433b43fc2ed5501e495621fc4072b1dbf6cefc048843e0f4ec7
